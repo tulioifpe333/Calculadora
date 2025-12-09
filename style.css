@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: lightgray;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 320px;
+}
+
+
+.display {
+  background: white;
+  border: 1px solid black;
+  height: 60px;
+  text-align: right;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.small-display {
+  font-size: 12px;
+  color: gray;
+}
+
+.main-display {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+
+.btn {
+  height: 50px;
+  border: 1px solid black;
+  background: #ddd;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+
+[data-action="operation"] {
+  background: orange;
+}
+
+[data-action="equals"] {
+  background: lightgreen;
+  grid-column: span 2;
+}
+
+/* Histórico com layout básico */
+.history-card {
+  margin-top: 15px;
+  background: white;
+  border: 1px solid black;
+  padding: 5px;
+}
+
+.history-list li {
+  margin: 3px 0;
+  border: 1px solid black;
+  padding: 3px;
+  cursor: pointer;
+}

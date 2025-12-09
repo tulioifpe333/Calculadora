@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PoC - Calculadora</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="container">
+<section class="calculator-card">
+<div class="display">
+<div id="small-display" class="small-display"></div>
+<div id="main-display" class="main-display">0</div>
+</div>
+
+
+<div class="buttons">
+<button class="btn wide" data-action="clear">C</button>
+<button class="btn" data-action="back">←</button>
+<button class="btn" data-action="operation" data-op="/">÷</button>
+
+
+<button class="btn" data-number="7">7</button>
+<button class="btn" data-number="8">8</button>
+<button class="btn" data-number="9">9</button>
+<button class="btn" data-action="operation" data-op="*">×</button>
+
+
+<button class="btn" data-number="4">4</button>
+<button class="btn" data-number="5">5</button>
+<button class="btn" data-number="6">6</button>
+<button class="btn" data-action="operation" data-op="-">−</button>
+
+
+<button class="btn" data-number="1">1</button>
+<button class="btn" data-number="2">2</button>
+<button class="btn" data-number="3">3</button>
+<button class="btn" data-action="operation" data-op="+">+</button>
+
+
+<button class="btn" data-number="0">0</button>
+<button class="btn" data-number=".">.</button>
+<button class="btn" data-action="equals">=</button>
+</div>
+</section>
+
+
+<aside class="history-card">
+<h2>Histórico (sessão)</h2>
+<ul id="history-list" class="history-list"></ul>
+<div class="history-hint">Clique em um item para carregar o resultado.</div>
+</aside>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
